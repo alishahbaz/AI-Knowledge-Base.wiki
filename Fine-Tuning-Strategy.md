@@ -32,4 +32,4 @@ flowchart TD
     PEFT --> Soft[Soft Prompting: Optimize prompt vectors]
 ```
 
-[Next: The Fine-Tuning Process](/Fine-Tuning-Process)
+[Next: The Fine-Tuning Process](Fine-Tuning-Process)
