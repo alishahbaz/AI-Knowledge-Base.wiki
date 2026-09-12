@@ -25,4 +25,4 @@ flowchart LR
     E --> F[Chat-Ready LLM]
 ```
 
-[Next: How It Works - RAG](/How-It-Works)
+[Next: How It Works - RAG](How-It-Works)
