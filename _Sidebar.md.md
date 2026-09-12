@@ -1,7 +1,7 @@
 ### 🚀 Getting Started
-- [Home](/Home)
-- [Introduction](/Introduction)
-- [Basics](/Basics)
+- [Home](Home)
+- [Introduction](Introduction)
+- [Basics](Basics)
 
 ### 🧠 Core Knowledge
 - [Core Concepts](/Core-Concepts)
