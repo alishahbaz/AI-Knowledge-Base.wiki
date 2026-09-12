@@ -27,4 +27,4 @@ If you want to try this today, look into these tools:
 2. **Axolotl**: A configuration-based trainer that supports most open-source models.
 3. **Hugging Face PEFT**: The industry-standard library for implementing these methods.
 
-[Back to Strategy](/Fine-Tuning-Strategy) | [Return Home](/Home)
+[Back to Strategy](Fine-Tuning-Strategy) | [Return Home](Home)
