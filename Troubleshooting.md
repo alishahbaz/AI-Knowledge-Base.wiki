@@ -11,4 +11,4 @@
 LLMs often ignore information placed in the middle of a very long prompt.
 **Solution:** Place the most critical instructions and the most relevant data at the very **top** and very **bottom** of the context.
 
-[Next: Glossary](/Glossary)
+[Next: Glossary](Glossary)
