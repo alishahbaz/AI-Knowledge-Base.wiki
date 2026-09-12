@@ -38,4 +38,4 @@ You will need to set:
 ### Step D: Evaluation
 Compare the fine-tuned model against the base model using a **Hold-out Test Set** (data the model hasn't seen during training).
 
-[Next: Practical Implementation with LoRA](/PEFT-and-LoRA)
+[Next: Practical Implementation with LoRA](PEFT-and-LoRA)
