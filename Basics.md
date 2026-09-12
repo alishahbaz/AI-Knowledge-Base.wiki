@@ -30,4 +30,4 @@ sequenceDiagram
 - **Temperature 0**: The model always picks the most likely token. (Best for facts/coding).
 - **Temperature 1+**: The model takes risks with less likely tokens. (Best for creativity).
 
-[Next: Core Concepts](/Core-Concepts)
+[Next: Core Concepts](Core-Concepts)
