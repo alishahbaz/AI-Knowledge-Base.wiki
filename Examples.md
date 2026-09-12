@@ -36,4 +36,4 @@ When defining a tool for an agent, use a clear schema:
 3. $\rightarrow$ Construct Prompt: *"Answer the question based on this: [Chunk]. Question: How do I reset my password?"*
 4. $\rightarrow$ LLM Answer: *"You can reset your password on the /settings page."*
 
-[Next: Troubleshooting](/Troubleshooting)
+[Next: Troubleshooting](Troubleshooting)
