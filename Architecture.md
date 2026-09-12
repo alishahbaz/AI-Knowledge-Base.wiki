@@ -44,4 +44,4 @@ Advanced agents use patterns like **ReAct** (Reason + Act):
 - **Observation**: "Order #998 found."
 - **Thought**: "Now I can check the shipping status for #998."
 
-[Next: Advanced Topics](/Advanced-Topics)
+[Next: Advanced Topics](Advanced-Topics)
