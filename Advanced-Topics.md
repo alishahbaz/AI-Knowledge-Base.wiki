@@ -30,4 +30,4 @@ Tokens cost money and increase latency.
 - **Summarize**: Use a smaller model to summarize long docs before sending them to the main model.
 - **Cache**: Store common prompt prefixes to save on compute.
 
-[Next: Examples](/Examples)
+[Next: Examples](Examples)
